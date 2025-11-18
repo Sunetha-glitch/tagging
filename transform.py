@@ -1,2 +1,3 @@
-def transform(records):
-    return records
+def load(records):
+    print("Loaded", len(records))
+
